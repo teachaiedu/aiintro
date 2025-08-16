@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Intro to AI & ChatGPT – Hands‑On Video Series</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--peach:#F9B27D;--orange:#F48B3B;--mint:#CFECEB;--ink:#161617;--cream:#fffaf4}
+    *{box-sizing:border-box}
+    html,body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream)}
+    a{color:inherit}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    header{position:sticky;top:0;background:rgba(255,250,244,.92);backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid #eee;z-index:50}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800}
+    .brand-badge{background:#dff3f2;border:2px solid #000;padding:6px 10px;border-radius:10px;font-weight:800}
+    .nav a{padding:8px 12px;border-radius:10px;text-decoration:none}
+    .btn{background:#000;color:#fff;border-radius:12px;padding:10px 14px;display:inline-block}
+    .btn.outline{background:transparent;color:#000;border:2px solid #000}
+    .hero{background:linear-gradient(180deg,var(--peach),#ffd7ae);padding:72px 0 56px;position:relative;overflow:hidden}
+    .hex{position:absolute;inset:auto -10% -30% auto;width:120%;height:220px;background:repeating-linear-gradient(60deg,#ffffff22 0 24px,#0000 24px 68px)}
+    .hero h1{font-size:clamp(28px,4.2vw,56px);line-height:1.05;margin:0 0 14px}
+    .hero p{font-size:clamp(16px,2.2vw,20px);margin:0 0 22px}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    section{padding:64px 0}
+    .band{background:var(--mint);padding:14px 0}
+    .kicker{letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#444;margin-bottom:10px}
+    .h2{font-size:clamp(24px,3vw,36px);margin:0 0 10px}
+    .lead{font-size:18px;opacity:.9}
+    .video-wrap{position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.12);background:#000}
+    .video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+    .card{grid-column:span 12;background:#fff;border:1px solid #eee;border-radius:18px;padding:22px;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+    .card h3{margin:0 0 8px;font-size:20px}
+    .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--orange);color:#fff;font-weight:800;margin-right:8px}
+    .toc{display:flex;gap:8px;flex-wrap:wrap}
+    .toc a{background:#fff;border:1px solid #eee;border-radius:12px;padding:8px 10px;text-decoration:none}
+    details{border:1px dashed #e6e6e6;border-radius:12px;padding:12px}
+    details>summary{cursor:pointer;font-weight:600}
+    ul{margin:8px 0 0 22px}
+    footer{padding:32px 0;border-top:1px solid #eee;font-size:14px;color:#555}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span class="brand-badge">TEACH</span>
+        <span>AI for Educators</span>
+      </div>
+      <nav>
+        <a href="#v1">V1</a>
+        <a href="#v2">V2</a>
+        <a href="#v3">V3</a>
+        <a href="#v4">V4</a>
+        <a href="#v5">V5</a>
+        <a href="#v6">V6</a>
+        <a href="#v7">V7</a>
+        <a href="#v8">V8</a>
+        <a href="#v9">V9</a>
+        <a href="#v10" class="btn">Challenge</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hex"></div>
+      <div class="container">
+        <p class="kicker">Hands‑On Video Series</p>
+        <h1>📘 Intro to AI & ChatGPT for Busy Teachers</h1>
+        <p class="lead">Each lesson is a 7–10 minute demo plus a simple proof task you can text or email. We’ll start with core LLM skills, then build toward classroom workflows. (We can localize examples for Kuwait City, Hawalli, or Al Ahmadi—just tell us your city.)</p>
+        <div class="cta-row">
+          <a href="#v1" class="btn">Start Video 1</a>
+          <a href="#toc" class="btn outline">See All Lessons</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="band" id="toc">
+      <div class="container">
+        <div class="toc">
+          <a href="#v1">1. What is AI?</a>
+          <a href="#v2">2. Set Up</a>
+          <a href="#v3">3. Customize</a>
+          <a href="#v4">4. Threads</a>
+          <a href="#v5">5. 4‑Prompt Build</a>
+          <a href="#v6">6. Projects</a>
+          <a href="#v7">7. Prompt Basics</a>
+          <a href="#v8">8. Personal Life</a>
+          <a href="#v9">9. Ethics & Safety</a>
+          <a href="#v10">10. Next Steps</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIDEO 1 -->
+    <section id="v1">
+      <div class="container">
+        <h2 class="h2">Video 1 – What Is AI? The Ecosystem for Educators</h2>
+        <div class="video-wrap"><iframe src="https://player.vimeo.com/video/76979871?h=8272103f6e" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="grid" style="margin-top:18px">
+          <div class="card sm-6"><h3><span class="num">A</span>What you’ll learn</h3>
+            <ul>
+              <li>Everyday AI (spellcheck, Siri, Netflix)</li>
+              <li>LLMs: ChatGPT, Claude, Gemini, Copilot, Grok</li>
+              <li>Wrappers: MagicSchool, Diffit, Eduaide, Curipod, Brisk</li>
+              <li>“LLMs are engines; wrappers are cars built on those engines.”</li>
+              <li>Why we focus on LLMs first</li>
+            </ul>
+          </div>
+          <div class="card sm-6"><h3><span class="num">B</span>Proof task</h3>
+            <p>Text or email your coach: <strong>one LLM</strong> you know and <strong>one wrapper</strong> you’ve used/seen.</p>
+          </div>
+          <div class="card"><details><summary>Mini script (7–10 min)</summary>
+            <ul>
+              <li>Show quick examples of everyday AI → connect to teaching.</li>
+              <li>Define LLMs in plain language; list major providers.</li>
+              <li>Explain wrappers with two teacher‑friendly examples.</li>
+              <li>Set expectation: We start with LLMs to build durable skills.</li>
+            </ul>
+          </details></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO 2 -->
+    <section id="v2">
+      <div class="container">
+        <h2 class="h2">Video 2 – Setting Up ChatGPT (or Claude, Gemini, Grok)</h2>
+        <div class="video-wrap"><iframe src="https://player.vimeo.com/video/76979871?h=8272103f6e" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="grid" style="margin-top:18px">
+          <div class="card sm-6"><h3><span class="num">A</span>What you’ll learn</h3>
+            <ul>
+              <li>Create a free account; free vs. paid</li>
+              <li>Browser vs. mobile app; quick tour of UI</li>
+              <li>History & sidebar basics</li>
+            </ul>
+          </div>
+          <div class="card sm-6"><h3><span class="num">B</span>Proof task</h3>
+            <p>Send a <strong>screenshot</strong> of your LLM home screen after logging in.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO 3 -->
+    <section id="v3">
+      <div class="container">
+        <h2 class="h2">Video 3 – Customizing Your AI Settings</h2>
+        <div class="video-wrap"><iframe src="https://player.vimeo.com/video/76979871?h=8272103f6e" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="grid" style="margin-top:18px">
+          <div class="card sm-6"><h3><span class="num">A</span>What you’ll learn</h3>
+            <ul>
+              <li>Custom instructions (e.g., “I teach 8th grade ELA in Virginia”).</li>
+              <li>Personalization in Claude/Grok; optional memory/tools.</li>
+              <li>Why this makes outputs more relevant.</li>
+            </ul>
+          </div>
+          <div class="card sm-6"><h3><span class="num">B</span>Proof task</h3>
+            <p>Copy/paste your <strong>custom instruction</strong> (no student data).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO 4 -->
+    <section id="v4">
+      <div class="container">
+        <h2 class="h2">Video 4 – Working with Threads: Rename & Organize</h2>
+        <div class="video-wrap"><iframe src="https://player.vimeo.com/video/76979871?h=8272103f6e" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="grid" style="margin-top:18px">
+          <div class="card sm-6"><h3><span class="num">A</span>What you’ll learn</h3>
+            <ul>
+              <li>What a thread is; rename for clarity.</li>
+              <li>Sidebar organization: school vs. personal.</li>
+              <li>Mobile vs. desktop views.</li>
+            </ul>
+          </div>
+          <div class="card sm-6"><h3><span class="num">B</span>Proof task</h3>
+            <p>Send a <strong>screenshot of your sidebar</strong> showing a renamed thread.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO 5 -->
+    <section id="v5">
+      <div class="container">
+        <h2 class="h2">Video 5 – Building a Thread with Four Prompts</h2>
+        <div class="video-wrap"><iframe src="https://player.vimeo.com/video/76979871?h=8272103f6e" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="grid" style="margin-top:18px">
+          <div class="card"><h3><span class="num">A</span>Demo sequence (copy‑ready)</h3>
+            <ol>
+              <li><strong>Draft a lesson outline:</strong> “You are an AP Physics teacher in Kuwait City. Create a 60‑minute lesson outline on circular motion. Include objectives, agenda, materials, checks for understanding.”</li>
+              <li><strong>Refine with standards:</strong> “Tighten the outline to align with [Cambridge/IB/Kuwait MoE or state] standards on uniform circular motion. Note exact code(s).”</li>
+              <li><strong>Add differentiation:</strong> “Add supports: EL WIDA 2–4, SPED (processing speed, reading comp), and extensions for advanced learners.”</li>
+              <li><strong>Summarize for parents:</strong> “Write a 120‑word parent update with tonight’s practice and how to help at home.”</li>
+            </ol>
+            <p><em>Hook:</em> This saves ~30 minutes of planning in ~3 minutes.</p>
+          </div>
+          <div class="card"><h3><span class="num">B</span>Proof task</h3>
+            <p>Copy/paste the <strong>final response</strong> from your 4‑prompt sequence.</p>
+          </div>
+          <div class="card"><details><summary>Mini script tips</summary>
+            <ul>
+              <li>Explain why layering prompts beats one giant prompt.</li>
+              <li>Show how to paste standards; remind to verify alignment.</li>
+              <li>Call out differentiation buckets clearly.</li>
+            </ul>
+          </details></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO 6 -->
+    <section id="v6">
+      <div class="container">
+        <h2 class="h2">Video 6 – Using Projects (Folders for Teachers)</h2>
+        <div class="video-wrap"><iframe src="https://player.vimeo.com/video/76979871?h=8272103f6e" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="grid" style="margin-top:18px">
+          <div class="card sm-6"><h3><span class="num">A</span>What you’ll learn</h3>
+            <ul>
+              <li>Create Projects to group threads (e.g., “Grade 8 ELA”, “Parent Communication”).</li>
+              <li>One Project per prep/initiative keeps things tidy.</li>
+            </ul>
+          </div>
+          <div class="card sm-6"><h3><span class="num">B</span>Proof task</h3>
+            <p>Send a <strong>screenshot</strong> of a Project with at least one thread inside.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO 7 -->
+    <section id="v7">
+      <div class="container">
+        <h2 class="h2">Video 7 – Prompting Basics for Beginners</h2>
+        <div class="video-wrap"><iframe src="https://player.vimeo.com/video/76979871?h=8272103f6e" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="grid" style="margin-top:18px">
+          <div class="card sm-6"><h3><span class="num">A</span>What you’ll learn</h3>
+            <ul>
+              <li>What a prompt is; weak vs. strong prompts.</li>
+              <li>Give role, context, constraints; ask for format.</li>
+              <li>Teacher examples: quizzes, summaries, scaffolds.</li>
+              <li>Note: multimodal features (voice, image) may vary by plan.</li>
+            </ul>
+          </div>
+          <div class="card sm-6"><h3><span class="num">B</span>Proof task</h3>
+            <p>Copy/paste one <strong>strong prompt</strong> you wrote and the AI’s answer.</p>
+          </div>
+          <div class="card"><details><summary>Starter prompt (copy‑ready)</summary>
+            <p>“You are a Grade 8 ELA teacher in Hawalli. Create a <strong>10‑question</strong> comprehension quiz (mix of multiple‑choice and short answer) for ‘The Tell‑Tale Heart.’ Include answer key and 2 scaffolds for EL WIDA 3.”</p>
+          </details></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO 8 -->
+    <section id="v8">
+      <div class="container">
+        <h2 class="h2">Video 8 – AI for Home & Personal Life</h2>
+        <div class="video-wrap"><iframe src="https://player.vimeo.com/video/76979871?h=8272103f6e" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="grid" style="margin-top:18px">
+          <div class="card sm-6"><h3><span class="num">A</span>What you’ll learn</h3>
+            <ul>
+              <li>Grocery planning, budgeting, travel, family meals.</li>
+              <li>Example: “Plan three gluten‑free lunches for my family.”</li>
+              <li>Balance: AI helps at school and at home.</li>
+            </ul>
+          </div>
+          <div class="card sm-6"><h3><span class="num">B</span>Proof task</h3>
+            <p>Share a <strong>screenshot</strong> or text of your AI’s response to a personal request.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO 9 -->
+    <section id="v9">
+      <div class="container">
+        <h2 class="h2">Video 9 – AI Ethics & Safety in Schools</h2>
+        <div class="video-wrap"><iframe src="https://player.vimeo.com/video/76979871?h=8272103f6e" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="grid" style="margin-top:18px">
+          <div class="card"><h3><span class="num">A</span>Ground rules</h3>
+            <ul>
+              <li><strong>Privacy:</strong> Never input names, IDs, IEP/504, health info.</li>
+              <li><strong>Bias:</strong> Outputs can stereotype; review with care.</li>
+              <li><strong>Accuracy:</strong> Hallucinations happen; verify facts.</li>
+              <li><strong>Transparency:</strong> Tell students when AI is used.</li>
+              <li><strong>Boundaries:</strong> Separate school vs. personal Projects.</li>
+              <li><strong>Do:</strong> experiment, verify, adapt. <strong>Don’t:</strong> paste student data, copy blindly, over‑rely.</li>
+            </ul>
+          </div>
+          <div class="card"><h3><span class="num">B</span>Proof task</h3>
+            <p>Text one reason (in your own words) why you should never put student names into AI <em>or</em> one risk of AI.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO 10 -->
+    <section id="v10">
+      <div class="container">
+        <h2 class="h2">Video 10 – Next Steps & 7‑Day AI Starter Challenge</h2>
+        <div class="video-wrap"><iframe src="https://player.vimeo.com/video/76979871?h=8272103f6e" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="grid" style="margin-top:18px">
+          <div class="card"><h3><span class="num">A</span>Recap</h3>
+            <p>Setup → customize → threads → projects → prompts → ethics. Start small: one school use + one personal use.</p>
+          </div>
+          <div class="card"><h3><span class="num">B</span>7‑Day Challenge</h3>
+            <ol>
+              <li>Rename a thread for clarity.</li>
+              <li>Make a grocery list for the week.</li>
+              <li>Explain a topic at <strong>3 grade levels</strong>.</li>
+              <li>Create a <strong>parent update</strong> from a lesson plan.</li>
+              <li>Build a <strong>quiz</strong> with an answer key.</li>
+              <li>Create a <strong>Project</strong> and move 2 threads into it.</li>
+              <li>Write one <strong>strong prompt</strong> and share the result.</li>
+            </ol>
+          </div>
+          <div class="card"><h3><span class="num">C</span>Proof task</h3>
+            <p>Send a screenshot of <strong>two active threads</strong> — one school‑related and one personal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2 class="h2">How to submit your proof tasks</h2>
+        <p class="lead">Email <a href="mailto:coach@example.com">coach@example.com</a> or WhatsApp <a href="https://wa.me/1234567890" target="_blank" rel="noopener">+1 (234) 567‑890</a>. Keep it simple: a screenshot or pasted text is perfect.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>&copy; <span id="year"></span> T.E.A.C.H. LLC. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body>
+</html>
